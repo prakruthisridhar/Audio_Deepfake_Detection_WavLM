@@ -1,9 +1,6 @@
-streamlit
+streamlit>=1.36
+plotly>=5.20
 numpy
 pandas
-plotly
-scipy
-soundfile
-librosa
-matplotlib
-scikit-learn
+soundfile  # optional: MP3 decoding and non-16-bit WAV
+scipy      # optional: higher-quality resampling
